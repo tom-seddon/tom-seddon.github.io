@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1430" height="28" viewBox="0 -10 11440 220" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="-10" width="11440" height="220" fill="#000"/>
+<rect x="100" y="40" width="130" height="130" fill="#004000" stroke="#888" stroke-width="8"/><text x="270" y="150" fill="#ccc" font-size="130">rough</text>
+<rect x="795" y="40" width="130" height="130" fill="#008000" stroke="#888" stroke-width="8"/><text x="965" y="150" fill="#ccc" font-size="130">fairway</text>
+<rect x="1640" y="40" width="130" height="130" fill="#00ff00" stroke="#888" stroke-width="8"/><text x="1810" y="150" fill="#ccc" font-size="130">green</text>
+<rect x="2335" y="40" width="130" height="130" fill="#808000" stroke="#888" stroke-width="8"/><text x="2505" y="150" fill="#ccc" font-size="130">bunker</text>
+<rect x="3105" y="40" width="130" height="130" fill="#808080" stroke="#888" stroke-width="8"/><text x="3275" y="150" fill="#ccc" font-size="130">path</text>
+<rect x="3725" y="40" width="130" height="130" fill="#008080" stroke="#888" stroke-width="8"/><text x="3895" y="150" fill="#ccc" font-size="130">water</text>
+<rect x="4420" y="45" width="120" height="120" fill="#606000" stroke="#0ff" stroke-width="12"/><text x="4590" y="150" fill="#ccc" font-size="130">tree</text>
+<circle cx="5105" cy="105" r="70" fill="#fff"/><text x="5210" y="150" fill="#ccc" font-size="130">tee</text>
+<line x1="5625" y1="170" x2="5625" y2="0" stroke="#fff" stroke-width="20"/><polygon points="5625,0 5725,35 5625,70" fill="#f00"/><text x="5755" y="150" fill="#ccc" font-size="130">cup</text>
+<path d="M6130 170 A 300 300 0 0 1 6260 40" fill="none" stroke="#6e6e6e" stroke-width="14"/><text x="6300" y="150" fill="#ccc" font-size="130">rings 50 yards apart</text>
+<rect x="7950" y="40" width="200" height="130" fill="#0f0"/><polygon points="7970,90 8060,90 8060,60 8130,105 8060,150 8060,120 7970,120" fill="#000"/><text x="8190" y="150" fill="#ccc" font-size="130">green's slope: downhill, longer is steeper</text>
+</svg>
